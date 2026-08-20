@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "The two targets exchange their current status effects"
 		},
-		"description": "<p>The two targets exchange their current status effects. A willing target may choose to be hit regardless of the Magic Check.</p><hr /><p><strong>Licensed:</strong> Reciprocal Transference &middot; <strong>Cheap/Witch:</strong> The Trade</p>",
+		"description": "<p>The two targets exchange their current status effects. A willing target may choose to be hit regardless of the Magic Check.</p><hr /><p><strong>Licensed:</strong> Reciprocal Transference &middot; <strong>Street:</strong> The Trade</p>",
 		"class": {
 			"value": "Malefactor"
 		},

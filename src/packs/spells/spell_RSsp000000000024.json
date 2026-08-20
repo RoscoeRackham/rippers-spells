@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Target loses MP equal to this spell's total HP cost, or 10 more if they are in Crisis"
 		},
-		"description": "<p>Target loses MP equal to this spell's total HP cost, or 10 more if they are in Crisis.</p><hr /><p><strong>Cheap/Witch:</strong> The Draw &middot; <strong>Also called:</strong> The Draw</p>",
+		"description": "<p>Target loses MP equal to this spell's total HP cost, or 10 more if they are in Crisis.</p><hr /><p><strong>Street:</strong> The Draw &middot; <strong>Also called:</strong> The Draw</p>",
 		"class": {
 			"value": "Sin-Eater"
 		},

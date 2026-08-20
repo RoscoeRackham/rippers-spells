@@ -90,7 +90,7 @@ for (const r of spells) {
   // register / alternate names footer
   const alt = [];
   if (r.licensed_name) alt.push(`<strong>Licensed:</strong> ${esc(r.licensed_name)}`);
-  if (r.cheap_name) alt.push(`<strong>Cheap/Witch:</strong> ${esc(r.cheap_name)}`);
+  if (r.cheap_name) alt.push(`<strong>Street:</strong> ${esc(r.cheap_name)}`);
   if (r.also_called && r.also_called !== `${r.licensed_name} | ${r.cheap_name}`) {
     alt.push(`<strong>Also called:</strong> ${esc(r.also_called)}`);
   }
@@ -155,7 +155,7 @@ pages.push({
     '<p><strong>Every spell is named by who taught it.</strong> The name a character uses announces where they learned it — two players can use different names for the same effect and both be right.</p>'
     + '<p>Four institutions, not two registers:</p><ul>'
     + '<li><strong>Licensed</strong> — the Lodge (Elementalist, Entropist, Spiritist). Pays in Mind Points; Latinate, taxonomic, eponymous.</li>'
-    + '<li><strong>Cheap</strong> — the street (Witch/Hexer). Pays in Hit Points; trade and slang.</li>'
+    + '<li><strong>Street</strong> — the cheap register (Witch/Hexer). Pays in Hit Points; trade and slang.</li>'
     + '<li><strong>The Halls</strong> — the Illusionist. Its own guild; stage-conjuring shop-talk.</li>'
     + '<li><strong>Inherited</strong> — the Vampyre. A nosology, not a curriculum.</li>'
     + '<li><strong>Bound</strong> — the Arcanum. Goetic and Enochian. Closed.</li></ul>'
@@ -180,7 +180,7 @@ for (const c of PART_B) {
   pages.push({
     _id: pid, name: `${c} — names`, type: 'text', title: { show: true, level: 1 },
     text: { format: 1, content:
-      `<table><thead><tr><th>Spell</th><th>Licensed</th><th>Cheap / Witch</th><th>Also called</th></tr></thead><tbody>${rows}</tbody></table>` },
+      `<table><thead><tr><th>Spell</th><th>Licensed</th><th>Street</th><th>Also called</th></tr></thead><tbody>${rows}</tbody></table>` },
     sort: 100000 + pn * 100000, ownership: { default: -1 }, flags: {},
     _key: `!journal.pages!${journalId}.${pid}`,
   });

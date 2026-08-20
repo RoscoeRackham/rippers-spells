@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "A fourth Phantasm with its own turn and your HP; targetable, cannot be used by other Skills or Commands; shatters after "
 		},
-		"description": "<p>A fourth Phantasm with its own turn and your HP; targetable, cannot be used by other Skills or Commands; shatters after 3 turns.</p><hr /><p><strong>Licensed:</strong> The Prestige &middot; <strong>Cheap/Witch:</strong> The Prestige &middot; <strong>Also called:</strong> The Prestige</p><p><em>Heroic-skill spell.</em></p>",
+		"description": "<p>A fourth Phantasm with its own turn and your HP; targetable, cannot be used by other Skills or Commands; shatters after 3 turns.</p><hr /><p><strong>Licensed:</strong> The Prestige &middot; <strong>Street:</strong> The Prestige &middot; <strong>Also called:</strong> The Prestige</p><p><em>Heroic-skill spell.</em></p>",
 		"class": {
 			"value": "Illusionist"
 		},

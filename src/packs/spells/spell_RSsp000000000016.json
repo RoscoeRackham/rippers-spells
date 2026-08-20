@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Lock a creature's damage to a chosen elemental type; ends after it applies twice"
 		},
-		"description": "<p>Lock a creature's damage to a chosen elemental type; ends after it applies twice. Offensive only if the target is an enemy.</p><hr /><p><strong>Licensed:</strong> Directed Transmutation &middot; <strong>Cheap/Witch:</strong> The Switch</p>",
+		"description": "<p>Lock a creature's damage to a chosen elemental type; ends after it applies twice. Offensive only if the target is an enemy.</p><hr /><p><strong>Licensed:</strong> Directed Transmutation &middot; <strong>Street:</strong> The Switch</p>",
 		"class": {
 			"value": "Sin-Eater"
 		},

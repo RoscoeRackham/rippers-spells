@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Targets cannot recover HP above their Crisis score or MP above half maximum"
 		},
-		"description": "<p>Targets cannot recover HP above their Crisis score or MP above half maximum. Lifted by healing others as much, or by wasting three potions.</p><hr /><p><strong>Licensed:</strong> The Inanition &middot; <strong>Cheap/Witch:</strong> The Wasting</p>",
+		"description": "<p>Targets cannot recover HP above their Crisis score or MP above half maximum. Lifted by healing others as much, or by wasting three potions.</p><hr /><p><strong>Licensed:</strong> The Inanition &middot; <strong>Street:</strong> The Wasting</p>",
 		"class": {
 			"value": "Vampyre"
 		},

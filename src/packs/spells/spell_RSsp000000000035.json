@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Raise a corpse as an obedient undead with half its former HP and MP, unable to recover either"
 		},
-		"description": "<p>Raise a corpse as an obedient undead with half its former HP and MP, unable to recover either. Lifted at 0 HP or after three healings.</p><hr /><p><strong>Licensed:</strong> The Ure Procedure &middot; <strong>Cheap/Witch:</strong> Lifting</p>",
+		"description": "<p>Raise a corpse as an obedient undead with half its former HP and MP, unable to recover either. Lifted at 0 HP or after three healings.</p><hr /><p><strong>Licensed:</strong> The Ure Procedure &middot; <strong>Street:</strong> Lifting</p>",
 		"class": {
 			"value": "Vampyre"
 		},

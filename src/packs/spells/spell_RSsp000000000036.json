@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Choose dazed, shaken, slow or weak as you cast"
 		},
-		"description": "<p>Choose dazed, shaken, slow or weak as you cast. Inflict that status on each target hit.</p><hr /><p><strong>Licensed:</strong> Applied Infirmity &middot; <strong>Cheap/Witch:</strong> Nobbling</p>",
+		"description": "<p>Choose dazed, shaken, slow or weak as you cast. Inflict that status on each target hit.</p><hr /><p><strong>Licensed:</strong> Applied Infirmity &middot; <strong>Street:</strong> Nobbling</p>",
 		"class": {
 			"value": "Malefactor"
 		},

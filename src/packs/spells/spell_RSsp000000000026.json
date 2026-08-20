@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "If the target would drop to 0 HP you may set their HP to yours and immediately Surrender or Sacrifice; if you fall other"
 		},
-		"description": "<p>If the target would drop to 0 HP you may set their HP to yours and immediately Surrender or Sacrifice; if you fall otherwise, they lose HP equal to your Crisis score.</p><hr /><p><strong>Licensed:</strong> The Marchmont Ligature &middot; <strong>Cheap/Witch:</strong> The Knot</p>",
+		"description": "<p>If the target would drop to 0 HP you may set their HP to yours and immediately Surrender or Sacrifice; if you fall otherwise, they lose HP equal to your Crisis score.</p><hr /><p><strong>Licensed:</strong> The Marchmont Ligature &middot; <strong>Street:</strong> The Knot</p>",
 		"class": {
 			"value": "Sin-Eater"
 		},

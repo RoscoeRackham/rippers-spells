@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Target suffers poisoned and 3 poison damage each turn"
 		},
-		"description": "<p>Target suffers poisoned and 3 poison damage each turn. Lifted by transferring it via touch, or once it has dealt Crisis-score damage.</p><hr /><p><strong>Licensed:</strong> Transmissible Pyrexia &middot; <strong>Cheap/Witch:</strong> The Touch</p>",
+		"description": "<p>Target suffers poisoned and 3 poison damage each turn. Lifted by transferring it via touch, or once it has dealt Crisis-score damage.</p><hr /><p><strong>Licensed:</strong> Transmissible Pyrexia &middot; <strong>Street:</strong> The Touch</p>",
 		"class": {
 			"value": "Vampyre"
 		},

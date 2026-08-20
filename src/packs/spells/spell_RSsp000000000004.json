@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "A Phantasm attacks for (HR+12) damage ignoring Resistances (16 at L20, 18 at L40); reusable for 5 MP"
 		},
-		"description": "<p>A Phantasm attacks for (HR+12) damage ignoring Resistances (16 at L20, 18 at L40); reusable for 5 MP.</p><hr /><p><strong>Licensed:</strong> Spectral Projection: Strike &middot; <strong>Cheap/Witch:</strong> The Clout</p>",
+		"description": "<p>A Phantasm attacks for (HR+12) damage ignoring Resistances (16 at L20, 18 at L40); reusable for 5 MP.</p><hr /><p><strong>Licensed:</strong> Spectral Projection: Strike &middot; <strong>Street:</strong> The Clout</p>",
 		"class": {
 			"value": "Illusionist"
 		},

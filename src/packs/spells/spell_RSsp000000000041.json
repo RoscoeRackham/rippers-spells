@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Roll 1d6 per 10 MP spent: 1 nothing · 2 slow · 3 dazed · 4 weak · 5 shaken · 6 your choice of those four"
 		},
-		"description": "<p>Roll 1d6 per 10 MP spent: 1 nothing · 2 slow · 3 dazed · 4 weak · 5 shaken · 6 your choice of those four.</p><hr /><p><strong>Licensed:</strong> Idiopathic Onset &middot; <strong>Cheap/Witch:</strong> Pot Luck</p>",
+		"description": "<p>Roll 1d6 per 10 MP spent: 1 nothing · 2 slow · 3 dazed · 4 weak · 5 shaken · 6 your choice of those four.</p><hr /><p><strong>Licensed:</strong> Idiopathic Onset &middot; <strong>Street:</strong> Pot Luck</p>",
 		"class": {
 			"value": "Malefactor"
 		},

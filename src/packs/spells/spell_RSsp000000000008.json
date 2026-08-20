@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Each Phantasm shatters on an ally, restoring 20 HP; one Phantasm per ally per action"
 		},
-		"description": "<p>Each Phantasm shatters on an ally, restoring 20 HP; one Phantasm per ally per action.</p><hr /><p><strong>Licensed:</strong> Sacrificial Transfusion &middot; <strong>Cheap/Witch:</strong> Patching</p>",
+		"description": "<p>Each Phantasm shatters on an ally, restoring 20 HP; one Phantasm per ally per action.</p><hr /><p><strong>Licensed:</strong> Sacrificial Transfusion &middot; <strong>Street:</strong> Patching</p>",
 		"class": {
 			"value": "Illusionist"
 		},

@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Target must pass a Magic Check (DL = your Vampyre level + 6) or pay double to cast"
 		},
-		"description": "<p>Target must pass a Magic Check (DL = your Vampyre level + 6) or pay double to cast. Lifted after three attempts.</p><hr /><p><strong>Licensed:</strong> Aphasic Interdict &middot; <strong>Cheap/Witch:</strong> The Stammer</p>",
+		"description": "<p>Target must pass a Magic Check (DL = your Vampyre level + 6) or pay double to cast. Lifted after three attempts.</p><hr /><p><strong>Licensed:</strong> Aphasic Interdict &middot; <strong>Street:</strong> The Stammer</p>",
 		"class": {
 			"value": "Vampyre"
 		},

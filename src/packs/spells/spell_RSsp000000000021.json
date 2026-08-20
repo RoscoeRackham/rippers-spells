@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Each target recovers 30 MP (35 at L20, 40 at L40); halved if the HP cost is removed or unpaid"
 		},
-		"description": "<p>Each target recovers 30 MP (35 at L20, 40 at L40); halved if the HP cost is removed or unpaid.</p><hr /><p><strong>Cheap/Witch:</strong> On Tick &middot; <strong>Also called:</strong> On Tick</p>",
+		"description": "<p>Each target recovers 30 MP (35 at L20, 40 at L40); halved if the HP cost is removed or unpaid.</p><hr /><p><strong>Street:</strong> On Tick &middot; <strong>Also called:</strong> On Tick</p>",
 		"class": {
 			"value": "Sin-Eater"
 		},

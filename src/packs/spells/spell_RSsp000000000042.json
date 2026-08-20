@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "The target loses any spells or effects gained since the end of your last turn"
 		},
-		"description": "<p>The target loses any spells or effects gained since the end of your last turn. Effects following from a state — being in Crisis, holding an item — cannot be stripped.</p><hr /><p><strong>Licensed:</strong> Atavism &middot; <strong>Cheap/Witch:</strong> Scratched</p>",
+		"description": "<p>The target loses any spells or effects gained since the end of your last turn. Effects following from a state — being in Crisis, holding an item — cannot be stripped.</p><hr /><p><strong>Licensed:</strong> Atavism &middot; <strong>Street:</strong> Scratched</p>",
 		"class": {
 			"value": "Malefactor"
 		},

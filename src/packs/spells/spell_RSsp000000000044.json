@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Target's Defense and Magic Defense each drop by 2"
 		},
-		"description": "<p>Target's Defense and Magic Defense each drop by 2. Ends once the target has been hit by three Attacks or offensive spells.</p><hr /><p><strong>Licensed:</strong> Structural Fatigue &middot; <strong>Cheap/Witch:</strong> Working Loose</p>",
+		"description": "<p>Target's Defense and Magic Defense each drop by 2. Ends once the target has been hit by three Attacks or offensive spells.</p><hr /><p><strong>Licensed:</strong> Structural Fatigue &middot; <strong>Street:</strong> Working Loose</p>",
 		"class": {
 			"value": "Malefactor"
 		},

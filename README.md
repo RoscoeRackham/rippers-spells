@@ -9,7 +9,7 @@ Rippers content, **not for redistribution**; ships **no** Project FU or Fabula U
 | Pack | Type | Contents |
 |---|---|---|
 | **Rippers Spells** (`spells`) | Item (`spell`) | 45 `type:"spell"` Items for the four Rippers-only caster classes PFU lacks — **Illusionist, Malefactor, Vampyre, Sin-Eater** — plus their heroic-skill spells. Each carries class, MP cost, target, duration, offensive flag, effect, and its register names. |
-| **Spell Names — The Registers** (`spell-names`) | JournalEntry | Names-only register for the **core** casters PFU already ships (Elementalist, Spiritist, Entropist, Hexer): the four-institution style intro + a per-class table mapping each core spell to its Licensed / Cheap-Witch / also-called names. **No Items** — PFU already provides those spells. |
+| **Spell Names — The Registers** (`spell-names`) | JournalEntry | Names-only register for the **core** casters PFU already ships (Elementalist, Spiritist, Entropist, Hexer): the four-institution style intro + a per-class table mapping each core spell to its Licensed / Street / also-called names. **No Items** — PFU already provides those spells. |
 
 Generated from `lodge-docs/SPELLS-master-list.json` (style: `lodge-docs/SPELLS-naming-registers.md`).
 

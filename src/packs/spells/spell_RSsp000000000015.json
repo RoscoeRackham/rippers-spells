@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Name a damage type; the target takes 5 extra from it and the creature that dealt it heals half the loss"
 		},
-		"description": "<p>Name a damage type; the target takes 5 extra from it and the creature that dealt it heals half the loss. Then ends.</p><hr /><p><strong>Licensed:</strong> Elective Affinity &middot; <strong>Cheap/Witch:</strong> Chalking</p>",
+		"description": "<p>Name a damage type; the target takes 5 extra from it and the creature that dealt it heals half the loss. Then ends.</p><hr /><p><strong>Licensed:</strong> Elective Affinity &middot; <strong>Street:</strong> Chalking</p>",
 		"class": {
 			"value": "Sin-Eater"
 		},

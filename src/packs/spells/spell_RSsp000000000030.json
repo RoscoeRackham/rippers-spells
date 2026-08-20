@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Targets cannot leave while another is up, and must pass an Opposed (MIG+WLP) Check or copy the first target's action"
 		},
-		"description": "<p>Targets cannot leave while another is up, and must pass an Opposed (MIG+WLP) Check or copy the first target's action.</p><hr /><p><strong>Licensed:</strong> Induced Automatism &middot; <strong>Cheap/Witch:</strong> The Yoke</p>",
+		"description": "<p>Targets cannot leave while another is up, and must pass an Opposed (MIG+WLP) Check or copy the first target's action.</p><hr /><p><strong>Licensed:</strong> Induced Automatism &middot; <strong>Street:</strong> The Yoke</p>",
 		"class": {
 			"value": "Vampyre"
 		},

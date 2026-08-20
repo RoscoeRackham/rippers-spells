@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Name one damage type"
 		},
-		"description": "<p>Name one damage type. The target is treated as Vulnerable to it against the next source of damage it suffers, then the effect ends.</p><hr /><p><strong>Licensed:</strong> Friability &middot; <strong>Cheap/Witch:</strong> The Give</p>",
+		"description": "<p>Name one damage type. The target is treated as Vulnerable to it against the next source of damage it suffers, then the effect ends.</p><hr /><p><strong>Licensed:</strong> Friability &middot; <strong>Street:</strong> The Give</p>",
 		"class": {
 			"value": "Malefactor"
 		},

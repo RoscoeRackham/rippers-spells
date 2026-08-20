@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Requires one spirit orb of each type; all enemies take 10 earth, 10 ice, 10 fire, 10 air, then (10 + your negative Bond "
 		},
-		"description": "<p>Requires one spirit orb of each type; all enemies take 10 earth, 10 ice, 10 fire, 10 air, then (10 + your negative Bond emotions) of a chosen type. Costs a Bond emotion.</p><hr /><p><strong>Licensed:</strong> The Convergence &middot; <strong>Cheap/Witch:</strong> The Four Winds</p><p><em>Heroic-skill spell.</em></p>",
+		"description": "<p>Requires one spirit orb of each type; all enemies take 10 earth, 10 ice, 10 fire, 10 air, then (10 + your negative Bond emotions) of a chosen type. Costs a Bond emotion.</p><hr /><p><strong>Licensed:</strong> The Convergence &middot; <strong>Street:</strong> The Four Winds</p><p><em>Heroic-skill spell.</em></p>",
 		"class": {
 			"value": "Sin-Eater"
 		},

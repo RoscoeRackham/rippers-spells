@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Name one action type other than Attack; each time the target takes it they lose Hit Points equal to their level"
 		},
-		"description": "<p>Name one action type other than Attack; each time the target takes it they lose Hit Points equal to their level. Ends after three occurrences.</p><hr /><p><strong>Licensed:</strong> Proscriptive Order &middot; <strong>Cheap/Witch:</strong> The Catch</p>",
+		"description": "<p>Name one action type other than Attack; each time the target takes it they lose Hit Points equal to their level. Ends after three occurrences.</p><hr /><p><strong>Licensed:</strong> Proscriptive Order &middot; <strong>Street:</strong> The Catch</p>",
 		"class": {
 			"value": "Malefactor"
 		},

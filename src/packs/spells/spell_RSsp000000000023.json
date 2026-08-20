@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Halves the next damage the target takes (before Affinities); negates it entirely if they are in Crisis"
 		},
-		"description": "<p>Halves the next damage the target takes (before Affinities); negates it entirely if they are in Crisis. Then ends.</p><hr /><p><strong>Licensed:</strong> Osseous Buttress &middot; <strong>Cheap/Witch:</strong> Shoring</p>",
+		"description": "<p>Halves the next damage the target takes (before Affinities); negates it entirely if they are in Crisis. Then ends.</p><hr /><p><strong>Licensed:</strong> Osseous Buttress &middot; <strong>Street:</strong> Shoring</p>",
 		"class": {
 			"value": "Sin-Eater"
 		},

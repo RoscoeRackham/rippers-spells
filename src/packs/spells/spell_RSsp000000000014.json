@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Retype a willing creature's weapon to poison; free attack if it's yours"
 		},
-		"description": "<p>Retype a willing creature's weapon to poison; free attack if it's yours.</p><hr /><p><strong>Cheap/Witch:</strong> Rusting &middot; <strong>Also called:</strong> Rusting</p>",
+		"description": "<p>Retype a willing creature's weapon to poison; free attack if it's yours.</p><hr /><p><strong>Street:</strong> Rusting &middot; <strong>Also called:</strong> Rusting</p>",
 		"class": {
 			"value": "Sin-Eater"
 		},

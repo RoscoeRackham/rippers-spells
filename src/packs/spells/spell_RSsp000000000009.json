@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Each target gains 40 extra maximum and current HP for 3 turns, then loses it (50 at L20, 60 at L40)"
 		},
-		"description": "<p>Each target gains 40 extra maximum and current HP for 3 turns, then loses it (50 at L20, 60 at L40).</p><hr /><p><strong>Licensed:</strong> The Winsloe Cordial &middot; <strong>Cheap/Witch:</strong> The Bottle</p>",
+		"description": "<p>Each target gains 40 extra maximum and current HP for 3 turns, then loses it (50 at L20, 60 at L40).</p><hr /><p><strong>Licensed:</strong> The Winsloe Cordial &middot; <strong>Street:</strong> The Bottle</p>",
 		"class": {
 			"value": "Illusionist"
 		},

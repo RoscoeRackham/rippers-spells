@@ -1,0 +1,47 @@
+{
+	"name": "Plague",
+	"type": "spell",
+	"_id": "RSsp000000000033",
+	"img": "icons/svg/book.svg",
+	"system": {
+		"fuid": "plague",
+		"source": "Rippers Unmasked — SPELLS-master-list.json",
+		"summary": {
+			"value": "Target suffers poisoned and 3 poison damage each turn"
+		},
+		"description": "<p>Target suffers poisoned and 3 poison damage each turn. Lifted by transferring it via touch, or once it has dealt Crisis-score damage.</p><hr /><p><strong>Licensed:</strong> Transmissible Pyrexia &middot; <strong>Cheap/Witch:</strong> The Touch</p>",
+		"class": {
+			"value": "Vampyre"
+		},
+		"mpCost": {
+			"value": "15 HP"
+		},
+		"target": {
+			"value": "One creature"
+		},
+		"duration": {
+			"value": "special"
+		},
+		"isOffensive": {
+			"value": true
+		},
+		"opportunity": "",
+		"hasRoll": {
+			"value": false
+		}
+	},
+	"effects": [],
+	"folder": null,
+	"flags": {
+		"rippers-spells": {
+			"printedClass": "Vampyre",
+			"offensive": "Yes",
+			"rollMechanicsInProse": true
+		}
+	},
+	"_stats": {
+		"coreVersion": "13.0.0",
+		"systemId": "projectfu"
+	},
+	"_key": "!items!RSsp000000000033"
+}

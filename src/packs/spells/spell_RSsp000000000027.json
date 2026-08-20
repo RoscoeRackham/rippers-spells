@@ -1,0 +1,47 @@
+{
+	"name": "Cardinal Blitz",
+	"type": "spell",
+	"_id": "RSsp000000000027",
+	"img": "icons/svg/book.svg",
+	"system": {
+		"fuid": "cardinal-blitz",
+		"source": "Rippers Unmasked — SPELLS-master-list.json",
+		"summary": {
+			"value": "Requires one spirit orb of each type; all enemies take 10 earth, 10 ice, 10 fire, 10 air, then (10 + your negative Bond "
+		},
+		"description": "<p>Requires one spirit orb of each type; all enemies take 10 earth, 10 ice, 10 fire, 10 air, then (10 + your negative Bond emotions) of a chosen type. Costs a Bond emotion.</p><hr /><p><strong>Licensed:</strong> The Convergence &middot; <strong>Cheap/Witch:</strong> The Four Winds</p><p><em>Heroic-skill spell.</em></p>",
+		"class": {
+			"value": "Sin-Eater"
+		},
+		"mpCost": {
+			"value": "50 HP"
+		},
+		"target": {
+			"value": "Special"
+		},
+		"duration": {
+			"value": "instantaneous"
+		},
+		"isOffensive": {
+			"value": false
+		},
+		"opportunity": "",
+		"hasRoll": {
+			"value": false
+		}
+	},
+	"effects": [],
+	"folder": null,
+	"flags": {
+		"rippers-spells": {
+			"printedClass": "Sin-Eater (Heroic Skill)",
+			"offensive": "No",
+			"rollMechanicsInProse": false
+		}
+	},
+	"_stats": {
+		"coreVersion": "13.0.0",
+		"systemId": "projectfu"
+	},
+	"_key": "!items!RSsp000000000027"
+}

@@ -1,0 +1,47 @@
+{
+	"name": "Harm",
+	"type": "spell",
+	"_id": "RSsp000000000032",
+	"img": "icons/svg/book.svg",
+	"system": {
+		"fuid": "harm",
+		"source": "Rippers Unmasked — SPELLS-master-list.json",
+		"summary": {
+			"value": "(MIG+WLP) damage — retyped to dark under your ruling"
+		},
+		"description": "<p>(MIG+WLP) damage — retyped to dark under your ruling. Opportunity: half again at the start of its turn.</p><hr /><p><strong>Licensed:</strong> Verbal Trauma &middot; <strong>Cheap/Witch:</strong> The Word</p>",
+		"class": {
+			"value": "Vampyre"
+		},
+		"mpCost": {
+			"value": "15 HP"
+		},
+		"target": {
+			"value": "One creature"
+		},
+		"duration": {
+			"value": "instantaneous"
+		},
+		"isOffensive": {
+			"value": true
+		},
+		"opportunity": "",
+		"hasRoll": {
+			"value": false
+		}
+	},
+	"effects": [],
+	"folder": null,
+	"flags": {
+		"rippers-spells": {
+			"printedClass": "Vampyre",
+			"offensive": "Yes",
+			"rollMechanicsInProse": true
+		}
+	},
+	"_stats": {
+		"coreVersion": "13.0.0",
+		"systemId": "projectfu"
+	},
+	"_key": "!items!RSsp000000000032"
+}

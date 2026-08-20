@@ -1,0 +1,47 @@
+{
+	"name": "Dither",
+	"type": "spell",
+	"_id": "RSsp000000000039",
+	"img": "icons/svg/book.svg",
+	"system": {
+		"fuid": "dither",
+		"source": "Rippers Unmasked — SPELLS-master-list.json",
+		"summary": {
+			"value": "Name one action type other than Attack; each time the target takes it they lose Hit Points equal to their level"
+		},
+		"description": "<p>Name one action type other than Attack; each time the target takes it they lose Hit Points equal to their level. Ends after three occurrences.</p><hr /><p><strong>Licensed:</strong> Proscriptive Order &middot; <strong>Cheap/Witch:</strong> The Catch</p>",
+		"class": {
+			"value": "Malefactor"
+		},
+		"mpCost": {
+			"value": "20"
+		},
+		"target": {
+			"value": "One creature"
+		},
+		"duration": {
+			"value": "scene"
+		},
+		"isOffensive": {
+			"value": false
+		},
+		"opportunity": "",
+		"hasRoll": {
+			"value": false
+		}
+	},
+	"effects": [],
+	"folder": null,
+	"flags": {
+		"rippers-spells": {
+			"printedClass": "Malefactor",
+			"offensive": "No",
+			"rollMechanicsInProse": false
+		}
+	},
+	"_stats": {
+		"coreVersion": "13.0.0",
+		"systemId": "projectfu"
+	},
+	"_key": "!items!RSsp000000000039"
+}

@@ -1,0 +1,50 @@
+{
+	"id": "rippers-spells",
+	"title": "Rippers Unmasked — Spells",
+	"description": "Spellcasting content Project FU does not cover: type:spell Items for the four Rippers-only caster classes (Illusionist, Malefactor, Vampyre, Sin-Eater) plus their heroic-skill spells, and a naming register for the core casters PFU already ships. Original campaign content, layered on Project FU. A personal-table module — not for redistribution.",
+	"version": "0.1.0",
+	"url": "https://github.com/RoscoeRackham/rippers-spells",
+	"manifest": "https://github.com/RoscoeRackham/rippers-spells/releases/latest/download/module.json",
+	"download": "https://github.com/RoscoeRackham/rippers-spells/releases/latest/download/rippers-spells.zip",
+	"compatibility": {
+		"minimum": "13",
+		"verified": "13",
+		"maximum": "13"
+	},
+	"authors": [
+		{ "name": "Austin (cubemail.exe)" }
+	],
+	"packs": [
+		{
+			"name": "spells",
+			"label": "Rippers Spells (Illusionist / Malefactor / Vampyre / Sin-Eater)",
+			"path": "packs/spells",
+			"type": "Item",
+			"system": "projectfu"
+		},
+		{
+			"name": "spell-names",
+			"label": "Spell Names — The Registers",
+			"path": "packs/spell-names",
+			"type": "JournalEntry"
+		}
+	],
+	"packFolders": [
+		{
+			"name": "Rippers — Spells",
+			"sorting": "m",
+			"packs": ["spells", "spell-names"]
+		}
+	],
+	"relationships": {
+		"systems": [
+			{ "id": "projectfu", "type": "system" }
+		]
+	},
+	"flags": {
+		"rippers-spells": {
+			"contentOnly": true,
+			"note": "Item spells validate against Project FU's spell DataModel (pack system:projectfu). No FU content is redistributed; no automation code."
+		}
+	}
+}

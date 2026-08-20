@@ -1,0 +1,47 @@
+{
+	"name": "Entangle",
+	"type": "spell",
+	"_id": "RSsp000000000030",
+	"img": "icons/svg/book.svg",
+	"system": {
+		"fuid": "entangle",
+		"source": "Rippers Unmasked — SPELLS-master-list.json",
+		"summary": {
+			"value": "Targets cannot leave while another is up, and must pass an Opposed (MIG+WLP) Check or copy the first target's action"
+		},
+		"description": "<p>Targets cannot leave while another is up, and must pass an Opposed (MIG+WLP) Check or copy the first target's action.</p><hr /><p><strong>Licensed:</strong> Induced Automatism &middot; <strong>Cheap/Witch:</strong> The Yoke</p>",
+		"class": {
+			"value": "Vampyre"
+		},
+		"mpCost": {
+			"value": "10 × T HP"
+		},
+		"target": {
+			"value": "Up to three creatures"
+		},
+		"duration": {
+			"value": "special"
+		},
+		"isOffensive": {
+			"value": true
+		},
+		"opportunity": "",
+		"hasRoll": {
+			"value": false
+		}
+	},
+	"effects": [],
+	"folder": null,
+	"flags": {
+		"rippers-spells": {
+			"printedClass": "Vampyre",
+			"offensive": "Yes",
+			"rollMechanicsInProse": true
+		}
+	},
+	"_stats": {
+		"coreVersion": "13.0.0",
+		"systemId": "projectfu"
+	},
+	"_key": "!items!RSsp000000000030"
+}

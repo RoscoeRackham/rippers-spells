@@ -1,0 +1,47 @@
+{
+	"name": "Create Phantasm: Mockery",
+	"type": "spell",
+	"_id": "RSsp000000000003",
+	"img": "icons/svg/book.svg",
+	"system": {
+		"fuid": "create-phantasm-mockery",
+		"source": "Rippers Unmasked — SPELLS-master-list.json",
+		"summary": {
+			"value": "A taunting Phantasm; the target's next Attack misses on an even Accuracy Check"
+		},
+		"description": "<p>A taunting Phantasm; the target's next Attack misses on an even Accuracy Check. Reusable for 5 MP.</p><hr /><p><strong>Licensed:</strong> Spectral Projection: Mockery &middot; <strong>Cheap/Witch:</strong> The Heckler</p>",
+		"class": {
+			"value": "Illusionist"
+		},
+		"mpCost": {
+			"value": "10"
+		},
+		"target": {
+			"value": "One creature"
+		},
+		"duration": {
+			"value": "scene"
+		},
+		"isOffensive": {
+			"value": true
+		},
+		"opportunity": "",
+		"hasRoll": {
+			"value": false
+		}
+	},
+	"effects": [],
+	"folder": null,
+	"flags": {
+		"rippers-spells": {
+			"printedClass": "Illusionist",
+			"offensive": "Yes",
+			"rollMechanicsInProse": true
+		}
+	},
+	"_stats": {
+		"coreVersion": "13.0.0",
+		"systemId": "projectfu"
+	},
+	"_key": "!items!RSsp000000000003"
+}

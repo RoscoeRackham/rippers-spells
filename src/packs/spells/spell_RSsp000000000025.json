@@ -1,0 +1,47 @@
+{
+	"name": "Rot",
+	"type": "spell",
+	"_id": "RSsp000000000025",
+	"img": "icons/svg/book.svg",
+	"system": {
+		"fuid": "rot",
+		"source": "Rippers Unmasked — SPELLS-master-list.json",
+		"summary": {
+			"value": "(HR+25) poison to the target, ignoring Resistances"
+		},
+		"description": "<p>(HR+25) poison to the target, ignoring Resistances.</p><hr /><p><strong>Licensed:</strong> Miasmatic Solution &middot; <strong>Also called:</strong> Miasmatic Solution | Rot</p>",
+		"class": {
+			"value": "Sin-Eater"
+		},
+		"mpCost": {
+			"value": "20 HP"
+		},
+		"target": {
+			"value": "One creature"
+		},
+		"duration": {
+			"value": "instantaneous"
+		},
+		"isOffensive": {
+			"value": true
+		},
+		"opportunity": "",
+		"hasRoll": {
+			"value": false
+		}
+	},
+	"effects": [],
+	"folder": null,
+	"flags": {
+		"rippers-spells": {
+			"printedClass": "Sin-Eater",
+			"offensive": "Yes",
+			"rollMechanicsInProse": true
+		}
+	},
+	"_stats": {
+		"coreVersion": "13.0.0",
+		"systemId": "projectfu"
+	},
+	"_key": "!items!RSsp000000000025"
+}

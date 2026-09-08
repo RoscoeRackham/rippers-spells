@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "All Phantasms shatter in a blinding flash; inflict dazed or shaken on each target hit"
 		},
-		"description": "<p>All Phantasms shatter in a blinding flash; inflict dazed or shaken on each target hit.</p><hr /><p><strong>Licensed:</strong> Magnesium Flash &middot; <strong>Street:</strong> The Dazzle</p>",
+		"description": "<p>All Phantasms shatter in a blinding flash; inflict dazed or shaken on each target hit.</p><hr /><p><strong>Licensed:</strong> Magnesium Flash &middot; <strong>Street:</strong> The Dazzle</p><hr /><p><strong>Inflicts:</strong> @EFFECT[dazed] @EFFECT[shaken] <em>(on hit (choose dazed OR shaken))</em></p>",
 		"class": {
 			"value": "Illusionist"
 		},
@@ -27,7 +27,40 @@
 		},
 		"opportunity": "",
 		"hasRoll": {
-			"value": false
+			"value": true
+		},
+		"rollInfo": {
+			"useWeapon": {
+				"hrZero": {
+					"value": false
+				}
+			},
+			"attributes": {
+				"primary": {
+					"value": "ins"
+				},
+				"secondary": {
+					"value": "wlp"
+				}
+			},
+			"accuracy": {
+				"value": 0
+			},
+			"damage": {
+				"hasDamage": {
+					"value": false
+				},
+				"type": {
+					"value": "physical"
+				},
+				"value": 0
+			}
+		},
+		"defense": "mdef",
+		"cost": {
+			"resource": "mp",
+			"amount": "5",
+			"perTarget": true
 		}
 	},
 	"effects": [],
@@ -35,8 +68,9 @@
 	"flags": {
 		"rippers-spells": {
 			"printedClass": "Illusionist",
-			"offensive": "Yes",
-			"rollMechanicsInProse": true
+			"offensive": "yes",
+			"combatWired": true,
+			"sourcePage": "Low Fantasy Atlas ~p.93-95 (Illusionist spells + Illusionist Magic rule p.93)"
 		}
 	},
 	"_stats": {

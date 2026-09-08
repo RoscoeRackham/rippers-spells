@@ -28,6 +28,11 @@
 		"opportunity": "",
 		"hasRoll": {
 			"value": false
+		},
+		"cost": {
+			"resource": "hp",
+			"amount": "10",
+			"perTarget": false
 		}
 	},
 	"effects": [],
@@ -35,8 +40,9 @@
 	"flags": {
 		"rippers-spells": {
 			"printedClass": "Sin-Eater",
-			"offensive": "No",
-			"rollMechanicsInProse": false
+			"offensive": "no",
+			"combatWired": false,
+			"sourcePage": "Jawloween 2025 ~p.27-28 (Witch = Sin-Eater; Magic of the Craft rule p.27)"
 		}
 	},
 	"_stats": {

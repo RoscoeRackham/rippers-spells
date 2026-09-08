@@ -28,6 +28,11 @@
 		"opportunity": "",
 		"hasRoll": {
 			"value": false
+		},
+		"cost": {
+			"resource": "mp",
+			"amount": "20",
+			"perTarget": false
 		}
 	},
 	"effects": [],
@@ -35,8 +40,9 @@
 	"flags": {
 		"rippers-spells": {
 			"printedClass": "Malefactor",
-			"offensive": "No",
-			"rollMechanicsInProse": false
+			"offensive": "no",
+			"combatWired": false,
+			"sourcePage": "Stella Impulsum p.66-68 (Malefaction spells; Malefactor Magic rule p.66)"
 		}
 	},
 	"_stats": {

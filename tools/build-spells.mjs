@@ -60,13 +60,80 @@ function durationOf(d) {
 const data = JSON.parse(readFileSync(MASTER, 'utf8'));
 const spells = data.spells;
 
+// Compiler's structured combat extraction (T74/FDN spell-wire). Keyed by spell
+// name; overlays PFU's native spell schema onto each Part-A Item so casting
+// rolls the Magic Check, deals typed damage, and offers the status on a hit.
+// SOURCING RULE: printed values only — owed, never invented.
+const COMBAT = join(MODULE, '..', '..', 'lodge-docs', 'spell-combat-data.json');
+const combatRaw = JSON.parse(readFileSync(COMBAT, 'utf8'));
+const combatList = Array.isArray(combatRaw) ? combatRaw : combatRaw.spells;
+const combatByName = new Map(combatList.map((c) => [c.name, c]));
+
+const FU_DAMAGE_TYPES = new Set(['physical', 'air', 'bolt', 'dark', 'earth', 'fire', 'ice', 'light', 'poison']);
+const ATTR = { INS: 'ins', WLP: 'wlp', MIG: 'mig', DEX: 'dex' };
+const lcAttr = (a) => ATTR[String(a || '').toUpperCase().trim()] || 'ins';
+function mapDamageType(t) {
+  if (!t) return null;
+  const s = String(t).toLowerCase().trim();
+  if (s === 'lightning') return 'bolt'; // FU calls it bolt
+  return FU_DAMAGE_TYPES.has(s) ? s : null; // composite/unknown -> null (owed)
+}
+// Printed {expr,type} -> PFU rollInfo.damage, or null when not cleanly
+// structurable (composite / conditional / flat / missing type -> owed, prose).
+function parseDamage(combat, name, owedArr) {
+  const dmg = combat.damage;
+  const isHarm = /\bHarm\b/i.test(name); // Vampyre Harm
+  if (!dmg) {
+    if (isHarm) { owedArr.push({ name, class: combat.class, reason: "RESOLVED (Austin ruling): Harm damage type = untyped" }); return { type: 'untyped', value: 0 }; }
+    return null;
+  }
+  const expr = String(dmg.expr || '');
+  const type = mapDamageType(dmg.type);
+  // Vampyre 'Harm' — Austin ruling: type = untyped (reverses the earlier
+  // retype-to-dark carried in the spec). Overrides the spec's printed type.
+  if (isHarm) {
+    const hm = expr.match(/^HR(?:\s*\+\s*(\d+))?/i);
+    owedArr.push({ name, class: combat.class, reason: "RESOLVED (Austin ruling): Harm damage type = untyped (reverses the earlier retype-to-dark)" });
+    return { type: 'untyped', value: hm && hm[1] ? parseInt(hm[1], 10) : 0 };
+  }
+  // Illusionist 'Create Phantasm: Strike' — Austin ruling: unaspected. PFU
+  // supports an untyped damage type (FU.damageTypes.untyped = "Untyped"), so
+  // use it rather than the Light fallback.
+  if (!type && /Create Phantasm:\s*Strike/i.test(name)) {
+    const sm = expr.match(/^HR(?:\s*\+\s*(\d+))?/i);
+    owedArr.push({ name, class: combat.class, reason: "RESOLVED (Austin ruling): unaspected -> PFU 'untyped' damage (PFU supports it; Light fallback unused)" });
+    return { type: 'untyped', value: sm && sm[1] ? parseInt(sm[1], 10) : 0 };
+  }
+  const composite = !type
+    || /[/+]|multi|chosen|then/i.test(String(dmg.type || ''))
+    || /then|\bor\b|per turn|per status|half target|named type|already in crisis/i.test(expr);
+  const m = expr.match(/^HR(?:\s*\+\s*(\d+))?/i);
+  if (!m || composite) {
+    owedArr.push({ name, class: combat.class, reason: `damage not cleanly structurable (expr="${expr}", type="${dmg.type}") — kept as prose, not auto-rolled` });
+    return null;
+  }
+  return { type, value: m[1] ? parseInt(m[1], 10) : 0 };
+}
+// Printed MP/HP cost string -> PFU system.cost {resource, amount, perTarget}.
+function parseCost(combat, name, owedArr) {
+  const s = String(combat.mpCost || '').trim();
+  if (!s) return null;
+  const resource = /hp/i.test(s) ? 'hp' : 'mp';
+  const perTarget = /[×x]\s*t\b|per target/i.test(s);
+  if (/up to|special/i.test(s)) owedArr.push({ name, class: combat.class, reason: `variable/special cost "${s}" — amount taken best-effort from the number` });
+  const nMatch = s.match(/\d+/);
+  return { resource, amount: nMatch ? nMatch[0] : '', perTarget };
+}
+
 // ---- PART A: spell Items ---------------------------------------------------
 rmSync(join(MODULE, 'src', 'packs', 'spells'), { recursive: true, force: true });
 mkdirSync(join(MODULE, 'src', 'packs', 'spells'), { recursive: true });
 
 const counts = {};
+const wiredCounts = {}; // per-class count of Items given native cast/damage
+let wiredTotal = 0;
 const owed = [];        // {name, class, reason}
-const offensiveTextOnly = [];
+const offensiveTextOnly = []; // offensive spells NOT auto-rolled (kept as prose)
 let idx = 0;
 
 for (const r of spells) {
@@ -79,13 +146,6 @@ for (const r of spells) {
 
   const offensive = String(r.offensive || '').trim();
   const isOff = offensive.toLowerCase() === 'yes';
-  if (isOff) offensiveTextOnly.push(`${bc}: ${r.name}`);
-  if (offensive.toLowerCase() === 'conditional') {
-    owed.push({ name: r.name, class: cls, reason: 'offensive="Conditional" — attack/roll semantics ambiguous; authored text-only' });
-  }
-  if (/special|up to/i.test(r.mp || '')) {
-    owed.push({ name: r.name, class: cls, reason: `variable/special MP cost "${r.mp}" — kept as a string, not a computed cost` });
-  }
 
   // register / alternate names footer
   const alt = [];
@@ -102,32 +162,73 @@ for (const r of spells) {
   if (alt.length) descParts.push(`<hr /><p>${alt.join(' &middot; ')}</p>`);
   if (isHeroic(cls)) descParts.push(`<p><em>Heroic-skill spell.</em></p>`);
 
+  // ---- combat overlay (Compiler's spell-combat-data, matched by name) -----
+  const combat = combatByName.get(r.name);
+  const cOff = combat ? combat.offensive === true : isOff;
+  const cHasRoll = !!(combat && combat.offensive === true && combat.castRoll);
+  const dmg = combat ? parseDamage(combat, r.name, owed) : null;
+  const cost = combat ? parseCost(combat, r.name, owed) : null;
+  let rollInfo = null;
+  if (cHasRoll) {
+    rollInfo = {
+      useWeapon: { hrZero: { value: false } },
+      attributes: { primary: { value: lcAttr(combat.castRoll.attr1) }, secondary: { value: lcAttr(combat.castRoll.attr2) } },
+      accuracy: { value: 0 },
+      damage: dmg
+        ? { hasDamage: { value: true }, type: { value: dmg.type }, value: dmg.value }
+        : { hasDamage: { value: false }, type: { value: 'physical' }, value: 0 },
+    };
+    wiredCounts[cls] = (wiredCounts[cls] || 0) + 1;
+    wiredTotal += 1;
+  } else if (cOff) {
+    offensiveTextOnly.push(`${bc}: ${r.name}`);
+  }
+  // opposed by something other than plain Magic Defense -> owed, left mdef + prose
+  if (combat && combat.opposedBy && String(combat.opposedBy).toLowerCase() !== 'none') {
+    owed.push({ name: r.name, class: cls, reason: `opposed by "${combat.opposedBy}" — not plain Magic Defense; defense left mdef, opposition in prose` });
+  }
+  // statuses -> inline @EFFECT[...] (PFU renders these as apply-on-hit on the card)
+  if (combat && (combat.statuses || []).length) {
+    const names = [...new Set(combat.statuses.map((x) => x.name))].filter((n) => n && n !== 'chosen');
+    if (names.length) {
+      const trig = combat.statuses[0].trigger ? ` <em>(${esc(clean(combat.statuses[0].trigger))})</em>` : '';
+      descParts.push(`<hr /><p><strong>Inflicts:</strong> ${names.map((n) => `@EFFECT[${n}]`).join(' ')}${trig}</p>`);
+    }
+    if (combat.statuses.some((x) => x.name === 'chosen')) owed.push({ name: r.name, class: cls, reason: 'status "chosen" (caster/target picks which) — left in prose' });
+  }
+  // compact mechanics line so the card reads the printed damage at a glance
+  if (cHasRoll && dmg) descParts.push(`<hr /><p><strong>【HR + ${dmg.value}】 ${dmg.type}</strong> damage on a hit.</p>`);
+
   const _id = id16('RSsp', idx);
+  const system = {
+    fuid: (r.name || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
+    source: 'Rippers Unmasked — SPELLS-master-list.json',
+    summary: { value: clean(r.effect).split('.')[0].slice(0, 120) },
+    description: descParts.join(''),
+    class: { value: bc },
+    mpCost: { value: String(combat?.mpCost ?? r.mp ?? '') },
+    target: { value: String(combat?.target ?? r.target ?? '') },
+    duration: { value: durationOf(combat?.duration ?? r.duration) },
+    isOffensive: { value: cOff },
+    opportunity: '',
+    hasRoll: { value: cHasRoll },
+  };
+  if (cHasRoll) { system.rollInfo = rollInfo; system.defense = 'mdef'; }
+  if (cost) system.cost = cost;
   const item = {
     name: r.name,
     type: 'spell',
     _id,
     img: 'icons/svg/book.svg',
-    system: {
-      fuid: (r.name || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
-      source: 'Rippers Unmasked — SPELLS-master-list.json',
-      summary: { value: clean(r.effect).split('.')[0].slice(0, 120) },
-      description: descParts.join(''),
-      class: { value: bc },
-      mpCost: { value: String(r.mp ?? '') },
-      target: { value: String(r.target ?? '') },
-      duration: { value: durationOf(r.duration) },
-      isOffensive: { value: isOff },
-      opportunity: '',
-      hasRoll: { value: false }, // roll/damage kept as prose — not inventing structured combat data
-    },
+    system,
     effects: [],
     folder: null,
     flags: {
       'rippers-spells': {
         printedClass: cls,
-        offensive,
-        rollMechanicsInProse: isOff, // PFU won't auto-roll; the (HR+X)/damage-type lives in the description
+        offensive: combat ? (combat.offensive === true ? 'yes' : 'no') : offensive,
+        combatWired: cHasRoll, // native cast roll + typed damage populated from the spec
+        sourcePage: combat?.page ?? null,
       },
     },
     _stats: { coreVersion: '13.0.0', systemId: 'projectfu' },
@@ -198,9 +299,9 @@ const journal = {
 writeFileSync(join(MODULE, 'src', 'packs', 'spell-names', 'journal_spell-names.json'), JSON.stringify(journal, null, '\t'));
 
 // ---- report ----------------------------------------------------------------
-console.log('PART A — spell Items by printed class:');
-for (const [k, v] of Object.entries(counts)) console.log(`  ${k}: ${v}`);
-console.log(`  TOTAL Part A Items: ${idx}`);
+console.log('PART A — spell Items by printed class (wired = native cast/damage):');
+for (const [k, v] of Object.entries(counts)) console.log(`  ${k}: ${v}  (wired ${wiredCounts[k] || 0})`);
+console.log(`  TOTAL Part A Items: ${idx}  (combat-wired: ${wiredTotal})`);
 console.log('PART B — core-caster name tables:');
 for (const [k, v] of Object.entries(coreCounts)) console.log(`  ${k}: ${v} spells`);
 console.log(`OFFENSIVE spells authored text-only (hasRoll=false; PFU won't auto-roll — mechanic is in the description prose): ${offensiveTextOnly.length}`);

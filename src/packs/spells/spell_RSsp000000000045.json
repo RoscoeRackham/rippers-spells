@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Ultimate"
 		},
-		"description": "<p>Ultimate. Inflicts all six status effects.</p><hr /><p><strong>Licensed:</strong> Comprehensive Insult &middot; <strong>Street:</strong> The Works</p><p><em>Heroic-skill spell.</em></p>",
+		"description": "<p>Ultimate. Inflicts all six status effects.</p><hr /><p><strong>Licensed:</strong> Comprehensive Insult &middot; <strong>Street:</strong> The Works</p><p><em>Heroic-skill spell.</em></p><hr /><p><strong>Inflicts:</strong> @EFFECT[dazed] @EFFECT[enraged] @EFFECT[shaken] @EFFECT[slow] @EFFECT[weak] @EFFECT[poisoned] <em>(auto (all six statuses))</em></p>",
 		"class": {
 			"value": "Malefactor"
 		},
@@ -28,6 +28,11 @@
 		"opportunity": "",
 		"hasRoll": {
 			"value": false
+		},
+		"cost": {
+			"resource": "mp",
+			"amount": "40",
+			"perTarget": false
 		}
 	},
 	"effects": [],
@@ -35,8 +40,9 @@
 	"flags": {
 		"rippers-spells": {
 			"printedClass": "Malefactor (Heroic Skill)",
-			"offensive": "No",
-			"rollMechanicsInProse": false
+			"offensive": "no",
+			"combatWired": false,
+			"sourcePage": "Stella Impulsum p.66-69 (Malefaction heroic)"
 		}
 	},
 	"_stats": {

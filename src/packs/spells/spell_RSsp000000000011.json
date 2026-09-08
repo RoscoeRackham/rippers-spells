@@ -28,6 +28,11 @@
 		"opportunity": "",
 		"hasRoll": {
 			"value": false
+		},
+		"cost": {
+			"resource": "mp",
+			"amount": "20",
+			"perTarget": false
 		}
 	},
 	"effects": [],
@@ -35,8 +40,9 @@
 	"flags": {
 		"rippers-spells": {
 			"printedClass": "Illusionist",
-			"offensive": "No",
-			"rollMechanicsInProse": false
+			"offensive": "no",
+			"combatWired": false,
+			"sourcePage": "Low Fantasy Atlas ~p.93-95 (Illusionist spells + Illusionist Magic rule p.93)"
 		}
 	},
 	"_stats": {

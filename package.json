@@ -1,13 +1,16 @@
 {
 	"name": "rippers-spells",
-	"version": "0.1.1",
+	"version": "0.2.2",
 	"private": true,
 	"type": "module",
 	"description": "Rippers Unmasked — Spells: Foundry spell Items (4 Rippers-only casters) + a core-spell naming register. Personal-table module.",
 	"scripts": {
 		"build": "node ./tools/build-spells.mjs",
 		"pack": "node ./tools/pack.mjs",
-		"unpack": "node ./tools/unpack.mjs"
+		"unpack": "node ./tools/unpack.mjs",
+		"zip": "rm -f rippers-spells.zip && zip -r -q rippers-spells.zip module.json package.json README.md tools src packs -x '*/.DS_Store'",
+		"release": "gh release create v$npm_package_version -R RoscoeRackham/rippers-spells --latest --title \"rippers-spells v$npm_package_version\" --notes \"rippers-spells v$npm_package_version\" ./module.json ./rippers-spells.zip",
+		"publish": "npm run build && npm run pack && npm run zip && npm run release"
 	},
 	"devDependencies": {
 		"@foundryvtt/foundryvtt-cli": "3.0.0"

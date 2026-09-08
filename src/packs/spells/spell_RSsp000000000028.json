@@ -28,6 +28,11 @@
 		"opportunity": "",
 		"hasRoll": {
 			"value": false
+		},
+		"cost": {
+			"resource": "hp",
+			"amount": "5",
+			"perTarget": false
 		}
 	},
 	"effects": [],
@@ -35,8 +40,9 @@
 	"flags": {
 		"rippers-spells": {
 			"printedClass": "Vampyre",
-			"offensive": "No",
-			"rollMechanicsInProse": false
+			"offensive": "no",
+			"combatWired": false,
+			"sourcePage": "Class - Vampire by Basil p.1-2 (maledictions; Magic Check rule p.1)"
 		}
 	},
 	"_stats": {

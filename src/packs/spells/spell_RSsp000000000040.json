@@ -27,7 +27,40 @@
 		},
 		"opportunity": "",
 		"hasRoll": {
-			"value": false
+			"value": true
+		},
+		"rollInfo": {
+			"useWeapon": {
+				"hrZero": {
+					"value": false
+				}
+			},
+			"attributes": {
+				"primary": {
+					"value": "ins"
+				},
+				"secondary": {
+					"value": "wlp"
+				}
+			},
+			"accuracy": {
+				"value": 0
+			},
+			"damage": {
+				"hasDamage": {
+					"value": false
+				},
+				"type": {
+					"value": "physical"
+				},
+				"value": 0
+			}
+		},
+		"defense": "mdef",
+		"cost": {
+			"resource": "mp",
+			"amount": "20",
+			"perTarget": false
 		}
 	},
 	"effects": [],
@@ -35,8 +68,9 @@
 	"flags": {
 		"rippers-spells": {
 			"printedClass": "Malefactor",
-			"offensive": "Yes",
-			"rollMechanicsInProse": true
+			"offensive": "yes",
+			"combatWired": true,
+			"sourcePage": "Stella Impulsum p.66-68 (Malefaction spells; Malefactor Magic rule p.66)"
 		}
 	},
 	"_stats": {

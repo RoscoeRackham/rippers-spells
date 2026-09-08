@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "(HR+25) poison to the target, ignoring Resistances"
 		},
-		"description": "<p>(HR+25) poison to the target, ignoring Resistances.</p><hr /><p><strong>Licensed:</strong> Miasmatic Solution &middot; <strong>Also called:</strong> Miasmatic Solution | Rot</p>",
+		"description": "<p>(HR+25) poison to the target, ignoring Resistances.</p><hr /><p><strong>Licensed:</strong> Miasmatic Solution &middot; <strong>Also called:</strong> Miasmatic Solution | Rot</p><hr /><p><strong>【HR + 25】 poison</strong> damage on a hit.</p>",
 		"class": {
 			"value": "Sin-Eater"
 		},
@@ -27,7 +27,40 @@
 		},
 		"opportunity": "",
 		"hasRoll": {
-			"value": false
+			"value": true
+		},
+		"rollInfo": {
+			"useWeapon": {
+				"hrZero": {
+					"value": false
+				}
+			},
+			"attributes": {
+				"primary": {
+					"value": "mig"
+				},
+				"secondary": {
+					"value": "wlp"
+				}
+			},
+			"accuracy": {
+				"value": 0
+			},
+			"damage": {
+				"hasDamage": {
+					"value": true
+				},
+				"type": {
+					"value": "poison"
+				},
+				"value": 25
+			}
+		},
+		"defense": "mdef",
+		"cost": {
+			"resource": "hp",
+			"amount": "20",
+			"perTarget": false
 		}
 	},
 	"effects": [],
@@ -35,8 +68,9 @@
 	"flags": {
 		"rippers-spells": {
 			"printedClass": "Sin-Eater",
-			"offensive": "Yes",
-			"rollMechanicsInProse": true
+			"offensive": "yes",
+			"combatWired": true,
+			"sourcePage": "Jawloween 2025 ~p.27-28 (Witch = Sin-Eater; Magic of the Craft rule p.27)"
 		}
 	},
 	"_stats": {

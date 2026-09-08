@@ -9,7 +9,7 @@
 		"summary": {
 			"value": "Target suffers poisoned, or takes (HR+30) poison if already in Crisis"
 		},
-		"description": "<p>Target suffers poisoned, or takes (HR+30) poison if already in Crisis.</p><hr /><p><strong>Licensed:</strong> Suppurative Advance &middot; <strong>Also called:</strong> Suppurative Advance | Fester</p>",
+		"description": "<p>Target suffers poisoned, or takes (HR+30) poison if already in Crisis.</p><hr /><p><strong>Licensed:</strong> Suppurative Advance &middot; <strong>Also called:</strong> Suppurative Advance | Fester</p><hr /><p><strong>Inflicts:</strong> @EFFECT[poisoned] <em>(on hit (if not already in Crisis))</em></p>",
 		"class": {
 			"value": "Sin-Eater"
 		},
@@ -27,7 +27,40 @@
 		},
 		"opportunity": "",
 		"hasRoll": {
-			"value": false
+			"value": true
+		},
+		"rollInfo": {
+			"useWeapon": {
+				"hrZero": {
+					"value": false
+				}
+			},
+			"attributes": {
+				"primary": {
+					"value": "mig"
+				},
+				"secondary": {
+					"value": "wlp"
+				}
+			},
+			"accuracy": {
+				"value": 0
+			},
+			"damage": {
+				"hasDamage": {
+					"value": false
+				},
+				"type": {
+					"value": "physical"
+				},
+				"value": 0
+			}
+		},
+		"defense": "mdef",
+		"cost": {
+			"resource": "hp",
+			"amount": "10",
+			"perTarget": false
 		}
 	},
 	"effects": [],
@@ -35,8 +68,9 @@
 	"flags": {
 		"rippers-spells": {
 			"printedClass": "Sin-Eater",
-			"offensive": "Yes",
-			"rollMechanicsInProse": true
+			"offensive": "yes",
+			"combatWired": true,
+			"sourcePage": "Jawloween 2025 ~p.27-28 (Witch = Sin-Eater; Magic of the Craft rule p.27)"
 		}
 	},
 	"_stats": {

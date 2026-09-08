@@ -2,7 +2,7 @@
 	"id": "rippers-spells",
 	"title": "Rippers Unmasked — Spells",
 	"description": "Spellcasting content Project FU does not cover: type:spell Items for the four Rippers-only caster classes (Illusionist, Malefactor, Vampyre, Sin-Eater) plus their heroic-skill spells, and a naming register for the core casters PFU already ships. Original campaign content, layered on Project FU. A personal-table module — not for redistribution.",
-	"version": "0.1.1",
+	"version": "0.2.2",
 	"url": "https://github.com/RoscoeRackham/rippers-spells",
 	"manifest": "https://github.com/RoscoeRackham/rippers-spells/releases/latest/download/module.json",
 	"download": "https://github.com/RoscoeRackham/rippers-spells/releases/latest/download/rippers-spells.zip",
@@ -12,7 +12,9 @@
 		"maximum": "13"
 	},
 	"authors": [
-		{ "name": "Austin (cubemail.exe)" }
+		{
+			"name": "Austin (cubemail.exe)"
+		}
 	],
 	"packs": [
 		{
@@ -33,12 +35,18 @@
 		{
 			"name": "Rippers — Spells",
 			"sorting": "m",
-			"packs": ["spells", "spell-names"]
+			"packs": [
+				"spells",
+				"spell-names"
+			]
 		}
 	],
 	"relationships": {
 		"systems": [
-			{ "id": "projectfu", "type": "system" }
+			{
+				"id": "projectfu",
+				"type": "system"
+			}
 		]
 	},
 	"flags": {

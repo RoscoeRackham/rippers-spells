@@ -27,7 +27,40 @@
 		},
 		"opportunity": "",
 		"hasRoll": {
-			"value": false
+			"value": true
+		},
+		"rollInfo": {
+			"useWeapon": {
+				"hrZero": {
+					"value": false
+				}
+			},
+			"attributes": {
+				"primary": {
+					"value": "ins"
+				},
+				"secondary": {
+					"value": "wlp"
+				}
+			},
+			"accuracy": {
+				"value": 0
+			},
+			"damage": {
+				"hasDamage": {
+					"value": false
+				},
+				"type": {
+					"value": "physical"
+				},
+				"value": 0
+			}
+		},
+		"defense": "mdef",
+		"cost": {
+			"resource": "mp",
+			"amount": "50",
+			"perTarget": false
 		}
 	},
 	"effects": [],
@@ -35,8 +68,9 @@
 	"flags": {
 		"rippers-spells": {
 			"printedClass": "Illusionist (Heroic Skill)",
-			"offensive": "Yes",
-			"rollMechanicsInProse": true
+			"offensive": "yes",
+			"combatWired": true,
+			"sourcePage": "Low Fantasy Atlas ~p.93-96 (Illusionist heroic)"
 		}
 	},
 	"_stats": {
